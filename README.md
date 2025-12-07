@@ -14,3 +14,17 @@ Una vez hechos los imports, podremos crear nuestra clase Resultado, la cual cons
 Después, tendremos que crear el método estático "IntroducirURLs" para poder obtener todos los resultados ya comentados antes.
 
 <img width="929" height="943" alt="Captura de pantalla 2025-12-08 003408" src="https://github.com/user-attachments/assets/6cc206c4-4838-4baa-b671-7bb00b75762e" />
+
+
+## URLs
+Esta será nuestra clase principal ya que es donde se encuentra el programa.
+
+Dentro de nuestro main, tenemos que utilizar la clase creada anteriormente para que nuestro programa funcione correctamente.
+
+Lo primero que haremos es un Scanner para que podamos introducir desde consola las páginas web que queramos y declarar HttpCliente para que la petición sea posible.
+
+Después, tenemos que, con "Resultado", crear dos variables las cuales se encargarán de que la URL que introduzcamos pueda ser accesible por el programa.
+
+Por último, crearemos dos if-else que nos dirán cual página respondió más rápido y cual es la que más contenido tiene.
+
+<img width="1115" height="702" alt="Captura de pantalla 2025-12-08 003731" src="https://github.com/user-attachments/assets/c5854dcb-9462-466a-959a-69a021383946" />
